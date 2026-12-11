@@ -1,0 +1,25 @@
+[project]
+name = "projet-iris"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "KARY",email = "esterellekary@gmail.com"}
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "scikit-learn (>=1.10.0,<2.0.0)",
+    "joblib (>=1.6.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)"
+]
